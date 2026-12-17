@@ -1,4 +1,5 @@
 .DS_Store
 node_modules
+dashboard/data
 
 **/.claude/settings.local.json

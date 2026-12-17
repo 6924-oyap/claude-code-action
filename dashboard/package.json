@@ -1,0 +1,14 @@
+{
+  "name": "system-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Docker service dashboard: health, deployment logs, configuration and resource usage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

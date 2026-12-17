@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>System Dashboard</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%232dd4bf'/%3E%3Crect x='5' y='5' width='6' height='6' rx='1.5' fill='%23061218'/%3E%3Crect x='13' y='5' width='6' height='6' rx='1.5' fill='%23061218'/%3E%3Crect x='5' y='13' width='6' height='6' rx='1.5' fill='%23061218'/%3E%3Crect x='13' y='13' width='6' height='6' rx='1.5' fill='%23061218'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="/dashboard" data-link>
+          <span class="brand-mark" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="7" height="7" rx="1.5" />
+              <rect x="14" y="3" width="7" height="7" rx="1.5" />
+              <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              <rect x="14" y="14" width="7" height="7" rx="1.5" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong class="brand-name">System Dashboard</strong>
+            <span class="brand-sub">Docker console</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Sections">
+          <a href="/dashboard" data-link>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="7" height="7" rx="1.5" />
+              <rect x="14" y="3" width="7" height="7" rx="1.5" />
+              <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              <rect x="14" y="14" width="7" height="7" rx="1.5" />
+            </svg>
+            <span>Dashboard</span>
+          </a>
+          <a href="/logs" data-link>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m5 7 5 5-5 5" />
+              <path d="M13 17h6" />
+            </svg>
+            <span>Deployment Logs</span>
+          </a>
+          <a href="/configuration" data-link>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <path d="M4 7h10M18 7h2M4 17h2M10 17h10" />
+              <circle cx="16" cy="7" r="2.2" />
+              <circle cx="8" cy="17" r="2.2" />
+            </svg>
+            <span>Configuration</span>
+          </a>
+          <a href="/monitor" data-link>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 12h4l3-8 4 16 3-8h4" />
+            </svg>
+            <span>Resource Monitor</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-foot">
+          <div class="engine">
+            <span class="dot" id="engine-dot"></span>
+            <span id="engine-label">Docker engine</span>
+          </div>
+          <span class="muted" id="engine-version">Checking connection…</span>
+        </div>
+      </aside>
+
+      <main class="content" id="view"></main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
